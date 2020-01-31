@@ -1,1 +1,4 @@
-This wiki is still work in progress
+- [Features](https://github.com/Reispfannenfresser/taunt/wiki/Features)
+- Extensions
+  - [Creating your own taunt extensions](https://github.com/Reispfannenfresser/taunt/wiki/Creating-your-own-clientsided-taunt-extension)
+  - [Creating your own taunts](https://github.com/Reispfannenfresser/taunt/wiki/Creating-your-own-taunts)
