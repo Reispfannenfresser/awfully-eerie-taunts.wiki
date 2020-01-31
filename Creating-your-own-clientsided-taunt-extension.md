@@ -1,4 +1,4 @@
-# Important Clientsided Global Variables
+# Important Global Variables
 
 Name | Type/value | LifeCycle| Description
 -|-|-|-
@@ -6,7 +6,7 @@ TAUNT | table | - | Stores all important taunt related variables.
 TAUNT.current_taunt | taunt | not nil when the player is taunting | Stores the taunt the client uses currently.
 TAUNT.current_taunt_ends_at | integer | bigger that CurTime() when the player is taunting | The time at which the current taunt will run out.
 
-# Important Clientsided Functions
+# Important Functions
 Name | Parameters | Returns | Description
 -|-|-|-
 TAUNT.Taunt | taunt | - | Makes the player taunt
