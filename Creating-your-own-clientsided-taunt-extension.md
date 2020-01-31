@@ -22,24 +22,12 @@ Name | Parameters | Description
 # Structures
 ## taunt
 ### Values
-Useable in client and server
-
 Name | Type | Description
 -|-|-
 name | string | The name the extension manager displays. This should be unique as it is used for identification.
 id | integer | will be set automatically. Must not be overriden.
 
-### Functions
-Usable in server
-
-Name | Parameters | Returns | Description
--|-|-|-
-CanTaunt | player | bool | Checks if the given player can use this taunt
-Taunt | player | - | Called when the given player uses this taunt.
-StopTaunt | player | - | Called when the given player is taunting and dies.
-
 ## extension
-Extensions are client sided.
 ### Values
 Name | Type | Description
 -|-|-
