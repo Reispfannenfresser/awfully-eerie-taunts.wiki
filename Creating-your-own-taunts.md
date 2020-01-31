@@ -25,3 +25,7 @@ Name | Parameters | Returns | Description
 CanTaunt | player | bool | Checks if the given player can use this taunt
 Taunt | player | - | Called when the given player uses this taunt.
 StopTaunt | player | - | Called when the given player is taunting and dies.
+
+# Examples
+A very simple and documented example is located [here](https://github.com/Reispfannenfresser/taunt/tree/master/wiki/taunt_taunt_example)
+An addon which automatically adds all .wav files inside a specified folder is located [here](https://github.com/Reispfannenfresser/taunt-ttt-plus) (This is only meant to be used for the terrortown gamemode though)
