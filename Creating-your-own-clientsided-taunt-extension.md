@@ -24,8 +24,9 @@ Name | Parameters | Description
 ### Values
 Name | Type | Description
 -|-|-
-name | string | The name the extension manager displays. This should be unique as it is used for identification.
 id | integer | will be set automatically. Must not be overriden.
+name | string | The name the extension manager displays. This should be unique as it is used for identification.
+duration | integer | The duration of this taunt.
 
 ## extension
 ### Values
