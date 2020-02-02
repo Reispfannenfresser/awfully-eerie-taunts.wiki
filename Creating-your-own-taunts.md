@@ -3,12 +3,12 @@ Everything described here only works on the server side
 # Important Functions
 Name | Parameters | Returns | Description
 -|-|-|-
-TAUNT.RegisterTaunt | taunt | - | Registers the given taunt. Should only be called in the "TAUNT_RegisterTaunts" hook.
+AET.RegisterTaunt | taunt | - | Registers the given taunt. Should only be called in the "AET_RegisterTaunts" hook.
 
 # Important Hooks
 Name | Parameters | Description
 -|-|-
-"TAUNT_RegisterTaunts" | - | This hook should be used for registering taunts.
+"AET_RegisterTaunts" | - | This hook should be used for registering taunts.
 
 # Structures
 ## taunt
@@ -27,5 +27,5 @@ Taunt | player | - | Called when the given player uses this taunt.
 StopTaunt | player | - | Called when the given player is taunting and dies.
 
 # Examples
-- A very simple and documented example is located [here](https://github.com/Reispfannenfresser/taunt/tree/master/wiki/taunt_taunt_example)
-- An addon which automatically adds all .wav files inside a specified folder is located [here](https://github.com/Reispfannenfresser/taunt-ttt-plus) (This is only meant to be used for the terrortown gamemode though)
+- A very simple and documented example is located [here](https://github.com/Reispfannenfresser/awfully-eerie-taunts/tree/master/wiki/aet_taunt_example)
+- An addon which automatically adds all .wav files inside a specified folder is located [here](https://github.com/Reispfannenfresser/awfully-eerie-taunts-ttt) (This is only meant to be used for the terrortown gamemode though)
