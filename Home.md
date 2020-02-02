@@ -1,4 +1,4 @@
-- [Features](https://github.com/Reispfannenfresser/taunt/wiki/Features)
+- [Features](https://github.com/Reispfannenfresser/awfully-eerie-taunts/wiki/Features)
 - Extensions
-  - [Creating your own taunt extensions](https://github.com/Reispfannenfresser/taunt/wiki/Creating-your-own-clientsided-taunt-extension)
-  - [Creating your own taunts](https://github.com/Reispfannenfresser/taunt/wiki/Creating-your-own-taunts)
+  - [Creating your own taunt extensions](https://github.com/Reispfannenfresser/awfully-eerie-taunts/wiki/Creating-your-own-clientsided-taunt-extension)
+  - [Creating your own taunts](https://github.com/Reispfannenfresser/awfully-eerie-taunts/wiki/Creating-your-own-taunts)
