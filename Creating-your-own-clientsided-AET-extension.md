@@ -2,22 +2,22 @@
 
 Name | Type/value | LifeCycle| Description
 -|-|-|-
-TAUNT | table | - | Stores all important taunt related variables.
-TAUNT.current_taunt | taunt | not nil when the player is taunting | Stores the taunt the client uses currently.
-TAUNT.current_taunt_ends_at | integer | bigger that CurTime() when the player is taunting | The time at which the current taunt will run out.
+AET | table | - | Stores all important aet related variables.
+AET.current_taunt | taunt | not nil when the player is taunting | Stores the taunt the client uses currently.
+AET.current_taunt_ends_at | integer | bigger that CurTime() when the player is taunting | The time at which the current taunt will run out.
 
 # Important Functions
 Name | Parameters | Returns | Description
 -|-|-|-
-TAUNT.Taunt | taunt | - | Makes the player taunt
-TAUNT.IsFavorite | taunt | bool | Check if the given taunt is favorited.
-TAUNT.AddToFavorites | taunt | - | Add the given taunt to favorites.
-TAUNT.RemoveFromFavorites | taunt | - | Removes the given taunt from favorites.
+AET.Taunt | taunt | - | Makes the player taunt
+AET.IsFavorite | taunt | bool | Check if the given taunt is favorited.
+AET.AddToFavorites | taunt | - | Add the given taunt to favorites.
+AET.RemoveFromFavorites | taunt | - | Removes the given taunt from favorites.
 
 # Important Hooks
 Name | Parameters | Description
 -|-|-
-"TAUNT_Register_Extensions" | - | This hook should be used for registering extensions.
+"AET_Register_Extensions" | - | This hook should be used for registering extensions.
 
 # Structures
 ## taunt
@@ -60,9 +60,9 @@ extension.name = "Example"
 -- this extension will be enabled when loaded
 extension.is_enabled = true
 
--- Use the "Taunt_Register_Extensions" hook to register your extensions
-hook.Add("TAUNT_Register_Extensions", "TAUNT_Register_Example", function()
-	TAUNT.RegisterExtension(extension)
+-- Use the "AET_Register_Extensions" hook to register your extensions
+hook.Add("AET_Register_Extensions", "AET_Register_Example", function()
+	AET.RegisterExtension(extension)
 end)
 ```
-Default extensions are located [here](https://github.com/Reispfannenfresser/taunt/tree/master/taunt/lua/taunt/client/extensions)
+Default extensions are located [here](https://github.com/Reispfannenfresser/awfully-eerie-taunts/tree/master/taunt/lua/taunt/client/extensions)
