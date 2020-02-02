@@ -1,13 +1,13 @@
 # Extensions
-Extensions are additional addons that can change the ux of TAUNT entirely.
-TAUNT has it's own extension manager (accessible via the ```taunt_extension_manager``` command).
+Extensions are additional addons that can change the ux of AET entirely.
+AET has it's own extension manager (accessible via the ```aet_extension_manager``` command).
 The extension manager can be used to enable/disable extensions.
 
 There currently is only one default extension:
-- Dark Tauntscreen (the gui of TAUNT)
+- Dark Tauntscreen (the gui of AET)
 
 # QOL
-- The command ```taunt_toggle_menu``` closes / opens the tauntscreen
+- The command ```aet_toggle_menu``` closes / opens the tauntscreen
 - Adds ULX commands for refreshing all taunts.
 - Supports the TTT2 bind system for all its console commands.
 
