@@ -65,4 +65,4 @@ hook.Add("AET_Register_Extensions", "AET_Register_Example", function()
 	AET.RegisterExtension(extension)
 end)
 ```
-Default extensions are located [here](https://github.com/Reispfannenfresser/awfully-eerie-taunts/tree/master/taunt/lua/taunt/client/extensions)
+Default extensions are located [here](https://github.com/Reispfannenfresser/awfully-eerie-taunts/tree/master/awfully_eerie_taunts/lua/aet/client/extensions)
